@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+build/
+
+# 시연 미디어는 공개 저장소에 포함하지 않음
+/web/media/*
+!/web/media/README.md
+/assets/*
+!/assets/README.md
